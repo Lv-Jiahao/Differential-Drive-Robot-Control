@@ -30,8 +30,8 @@ $$v_r = v + \frac{l \cdot \omega}{2}$$
 
 **里程计更新**：
 $$\theta(t) = \theta(t-1) + \omega \cdot \Delta t$$
-$$x(t) = x(t-1) + v \cdot \cos(\theta) \cdot \Delta t$$
-$$y(t) = y(t-1) + v \cdot \sin(\theta) \cdot \Delta t$$
+$$  x(t) = x(t-1) + v \cdot \cos(\theta) \cdot \Delta t$$
+$$  y(t) = y(t-1) + v \cdot \sin(\theta) \cdot \Delta t$$
 
 ### 3. 硬件驱动
 
